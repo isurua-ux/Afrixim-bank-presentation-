@@ -1,0 +1,6 @@
+{
+  "name": "QIOTAA — Strategic Investment Proposal to Afreximbank",
+  "description": "25-slide strategic investment presentation for Quantum Institute of Textile and Apparel (QIOTAA), Maseru, Lesotho, to the African Export-Import Bank (Afreximbank).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
